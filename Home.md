@@ -18,7 +18,7 @@ This guideline introduces a step-by-step process to help you get a high-level ov
 This pilot project is a short run for us to validate ideas and assumptions as well as call more resource in testing time. After this, we hope a better plan will be proposed and more activities will be followed-up to build a community of who care about sustainable development.
 
 ### Summary of Forrest See - the pilot - the first iteration
-The project is built on top of a simple 5-step process, e.g. data preparation, data processing, feature extraction, build a predictive model and communication. Before that, we take lessons from previous projects in climate change such as 
+The project is built on top of a simple 5-step process, e.g. data preparation, data processing, feature extraction, build a predictive model and communication. Before that, we take lessons from previous projects in climate change for Amazon Forrest.
 
 In this early stage, we use visualization and storytelling to show a picture of climate change affect a particular area of Vietnam - Son Tra Pennuisila in Danang city.
 
